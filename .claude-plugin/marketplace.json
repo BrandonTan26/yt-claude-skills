@@ -1,0 +1,27 @@
+{
+  "name": "yt-claude-skills",
+  "owner": {
+    "name": "Your Name"
+  },
+  "plugins": [
+    {
+      "name": "yt-studio-pack",
+      "source": "./",
+      "description": "Paket 11 skill manajemen channel YouTube: riset viral, skrip, packaging, editing, retensi, komentar, SEO, chapters, audit, shorts, dan jadwal upload.",
+      "version": "1.0.0",
+      "skills": [
+        "./skills/yt-viral",
+        "./skills/yt-script",
+        "./skills/yt-package",
+        "./skills/yt-edit",
+        "./skills/yt-retention",
+        "./skills/yt-comment",
+        "./skills/yt-seo",
+        "./skills/yt-chapters",
+        "./skills/yt-audit",
+        "./skills/yt-shorts",
+        "./skills/yt-plan"
+      ]
+    }
+  ]
+}
